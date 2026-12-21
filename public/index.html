@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en-AU">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#e8e9ff" />
+    <title>Thirds · Live rent split</title>
+    <link rel="icon" href="./favicon.svg" />
+    <link rel="preload" href="./display.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./body.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="./style.css" />
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="./"><img src="./favicon.svg" width="36" height="36" alt="" />Thirds</a>
+      <button class="help" id="help">
+        <svg
+          width="20"
+          height="20"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+        >
+          <circle cx="12" cy="12" r="9.5" />
+          <path d="M9.2 9a2.85 2.85 0 1 1 4 2.6q-1.2.6-1.2 2M12 17v-.25" /></svg
+        >How to play
+      </button>
+    </header>
+    <main id="main"><p class="wide">Opening Thirds…</p></main>
+    <div id="announce" role="status" class="sr"></div>
+    <dialog id="info" aria-labelledby="helpTitle">
+      <button class="close" aria-label="Close">×</button>
+      <h2 id="helpTitle">How to play</h2>
+      <p>Send each housemate their own invite. Save your private link to rejoin.</p>
+      <p>
+        Once everyone’s ready, pick the room you’d take at the price shown. Choose more than one only if
+        they’re tied. Your picks stay private.
+      </p>
+      <p>
+        If there’s no match, popular rooms get dearer and others get cheaper. The dot tracks the new
+        prices. Pick again until everyone gets a room they chose.
+      </p>
+      <p>
+        Each round has 25 seconds plus extra time. If someone disconnects, voting pauses until they
+        return.
+      </p>
+      <p>If several assignments work, Thirds picks one at random.</p>
+    </dialog>
+    <noscript>Enable JavaScript to play live.</noscript>
+  </body>
+</html>
